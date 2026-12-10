@@ -1,0 +1,12 @@
+{
+  "schema": 2,
+  "repository": "eperdeme/TamaPoke",
+  "maxReleases": 8,
+  "current": {
+    "name": "TamaPoke Next",
+    "channel": "Preview",
+    "manifest": "manifest.json",
+    "description": "Preview build from current main (release candidate). Stable releases remain selected by default.",
+    "notes": "This preview build is newer than the published Releases and has no release notes yet."
+  }
+}
