@@ -8,7 +8,8 @@
       "sprites": 303,
       "equivalent": [
         "4c625d85"
-      ]
+      ],
+      "file": "https://eperdeme.github.io/TamaPoke/web/sprites-kanto.pak"
     },
     "johto": {
       "index": 1,
@@ -17,7 +18,8 @@
       "sprites": 201,
       "equivalent": [
         "b89e10d2"
-      ]
+      ],
+      "file": "https://eperdeme.github.io/TamaPoke/web/sprites-johto.pak"
     },
     "hoenn": {
       "index": 2,
@@ -26,7 +28,8 @@
       "sprites": 271,
       "equivalent": [
         "0cd83ee2"
-      ]
+      ],
+      "file": "https://eperdeme.github.io/TamaPoke/web/sprites-hoenn.pak"
     },
     "sinnoh": {
       "index": 3,
@@ -35,7 +38,8 @@
       "sprites": 215,
       "equivalent": [
         "22ffc9a6"
-      ]
+      ],
+      "file": "https://eperdeme.github.io/TamaPoke/web/sprites-sinnoh.pak"
     },
     "unova": {
       "index": 4,
@@ -44,7 +48,8 @@
       "sprites": 286,
       "equivalent": [
         "ed0d42b0"
-      ]
+      ],
+      "file": "https://eperdeme.github.io/TamaPoke/web/sprites-unova.pak"
     },
     "kalos": {
       "index": 5,
@@ -53,7 +58,8 @@
       "sprites": 143,
       "equivalent": [
         "9c0d2b13"
-      ]
+      ],
+      "file": "https://eperdeme.github.io/TamaPoke/web/sprites-kalos.pak"
     },
     "alola": {
       "index": 6,
@@ -62,24 +68,27 @@
       "sprites": 167,
       "equivalent": [
         "2978d379"
-      ]
+      ],
+      "file": "https://eperdeme.github.io/TamaPoke/web/sprites-alola.pak"
     },
     "galar": {
       "index": 7,
       "bytes": 27383884,
       "crc32": "549d68ea",
-      "sprites": 175
+      "sprites": 175,
+      "file": "https://eperdeme.github.io/TamaPoke/web/sprites-galar.pak"
     },
     "paldea": {
       "index": 8,
       "bytes": 30350014,
       "crc32": "1d700be9",
-      "sprites": 198
+      "sprites": 198,
+      "file": "https://eperdeme.github.io/TamaPoke/web/sprites-paldea.pak"
     }
   },
   "cries": {
     "index": 99,
-    "file": "cries.pak",
+    "file": "https://eperdeme.github.io/TamaPoke/web/cries.pak",
     "bytes": 9658353,
     "crc32": "199cb96b",
     "files": 1025

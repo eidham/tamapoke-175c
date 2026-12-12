@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "repository": "eperdeme/TamaPoke",
+  "repository": "eidham/tamapoke-175c",
   "maxReleases": 8,
   "current": {
-    "name": "TamaPoke Next",
-    "channel": "Preview",
+    "name": "TamaPoke 175C",
+    "channel": "Current",
     "manifest": "manifest.json",
-    "description": "Preview build from current main (release candidate). Stable releases remain selected by default.",
-    "notes": "This preview build is newer than the published Releases and has no release notes yet."
+    "description": "1.75C (32MB) build v6.0.4-175c, hosted on this site. One-time USB migration; later updates via OTA.",
+    "notes": "See release notes below."
   }
 }

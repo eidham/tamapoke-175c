@@ -1,17 +1,17 @@
 {
-  "name": "TamaPoke",
-  "version": "5.1.0",
+  "name": "TamaPoke 175C",
+  "version": "6.0.4-175c",
   "new_install_prompt_erase": true,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "firmware/bootloader.bin?v=31b3c1be45dc5a76",
+          "path": "firmware/bootloader.bin?v=a672bb2ca37b0e5f",
           "offset": 0
         },
         {
-          "path": "firmware/partitions.bin?v=3da17763f6421761",
+          "path": "firmware/partitions.bin?v=679e7fa12da7aa35",
           "offset": 32768
         },
         {
@@ -19,8 +19,16 @@
           "offset": 57344
         },
         {
-          "path": "firmware/app.bin?v=ef5b312f4d8c1928",
+          "path": "firmware/app.bin?v=60b29343ea21e466",
           "offset": 65536
+        },
+        {
+          "path": "firmware/storage-a.bin?v=7a482ff3bddd9bd5",
+          "offset": 6356992
+        },
+        {
+          "path": "firmware/storage-b.bin?v=8c8e4b5007e71a26",
+          "offset": 19595264
         }
       ]
     }
