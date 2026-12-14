@@ -1,8 +1,8 @@
 {
   "board": "175c",
-  "version": "6.0.4-175c",
-  "build": 60400,
+  "version": "6.0.5-175c",
+  "build": 60500,
   "url": "https://eidham.github.io/tamapoke-175c/web/firmware/app.bin",
-  "sha256": "60b29343ea21e466c7cb9886ac9cd1d362955003d603616f8bf8f0c6944bbc41",
-  "size": 2600880
+  "sha256": "fc2ab4a6c9310be81613e55363b416d6798e366d4c0dd076bff6fb182a4883b4",
+  "size": 2602608
 }
